@@ -10,7 +10,7 @@ FDA_CATEGORY_SELECTION = [
 ]
 
 THERAPEUTIC_CATEGORY_SELECTION = [
-    ("anti_bactrial", "Anti Bactrial"),
+    ("anti_bacterial", "Anti Bacterial"),
     ("anti_fungal", "Anti Fungal"),
     ("anti_virus", "Anti Virus"),
     ("anti_helminth", "Anti Helminth"),
