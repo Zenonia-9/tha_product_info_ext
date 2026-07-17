@@ -1,0 +1,49 @@
+# Product Information Extension
+
+![Odoo 19](https://img.shields.io/badge/Odoo-19.0-875A7B?style=flat-square)
+![License](https://img.shields.io/badge/License-LGPL--3-blue?style=flat-square)
+![Category](https://img.shields.io/badge/Category-Inventory-4ECDC4?style=flat-square)
+
+Add pharmaceutical and regulatory product information to Odoo 19 product templates.
+
+## Fields
+
+- Generic Name
+- FDA Category
+- Therapeutic Category
+- Anatomy Category
+- Country of Origin
+- Pack Size
+- FDA Code
+
+## Form Layout
+
+- Shows Generic Name after Quantity On Hand.
+- Moves Category below Generic Name and places the FDA and category fields after it.
+- Shows Country of Origin and Pack Size after Purchase Taxes.
+- Shows FDA Code between Reference and Barcode.
+
+## Dependencies
+
+- `product`
+- `stock`
+- `account`
+
+## Installation
+
+1. Place the module in the custom addons path.
+2. Update the Apps list in Odoo.
+3. Install **Product Information Extension**.
+
+## Validation
+
+```bash
+docker exec odoo_19 odoo -d THA -u tha_product_info_ext --stop-after-init
+docker restart odoo_19
+```
+
+Verify the module load in `logs/server.log`, then save and reload a product with values in all seven fields.
+
+## License
+
+This module is licensed under `LGPL-3`.

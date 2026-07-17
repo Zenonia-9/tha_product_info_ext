@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="product_template_form_view_pharma_general" model="ir.ui.view">
+        <field name="name">product.template.form.pharma.general</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="stock.view_template_property_form"/>
+        <field name="priority">20</field>
+        <field name="arch" type="xml">
+            <field name="qty_available" position="after">
+                <field name="generic_name"/>
+            </field>
+            <field name="categ_id" position="attributes">
+                <attribute name="invisible">1</attribute>
+            </field>
+            <field name="generic_name" position="after">
+                <field name="categ_id" string="Category"/>
+                <field name="fda_category"/>
+                <field name="therapeutic_category"/>
+                <field name="anatomy_category"/>
+            </field>
+        </field>
+    </record>
+
+    <record id="product_template_form_view_pharma_purchase" model="ir.ui.view">
+        <field name="name">product.template.form.pharma.purchase</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="account.product_template_form_view"/>
+        <field name="priority">20</field>
+        <field name="arch" type="xml">
+            <field name="supplier_taxes_id" position="after">
+                <field name="pharma_country_of_origin"/>
+                <field name="pack_size"/>
+            </field>
+        </field>
+    </record>
+
+    <record id="product_template_form_view_pharma_identification" model="ir.ui.view">
+        <field name="name">product.template.form.pharma.identification</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product.product_template_only_form_view"/>
+        <field name="priority">20</field>
+        <field name="arch" type="xml">
+            <field name="default_code" position="after">
+                <field name="fda_code"/>
+            </field>
+        </field>
+    </record>
+</odoo>
