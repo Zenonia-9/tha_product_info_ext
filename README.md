@@ -16,6 +16,8 @@ Add pharmaceutical and regulatory product information to Odoo 19 product templat
 - Pack Size
 - FDA Code
 
+FDA Category, Therapeutic Category, and Anatomy Category are controlled selection fields. Their stored values use lowercase snake_case keys such as `anti_bactrial`, while the product form displays the original business labels such as **Anti Bactrial**.
+
 ## Form Layout
 
 - Shows Generic Name after Quantity On Hand.
