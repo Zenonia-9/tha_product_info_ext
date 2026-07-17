@@ -3,21 +3,16 @@
     <record id="product_template_form_view_pharma_general" model="ir.ui.view">
         <field name="name">product.template.form.pharma.general</field>
         <field name="model">product.template</field>
-        <field name="inherit_id" ref="stock.view_template_property_form"/>
-        <field name="priority">20</field>
+        <field name="inherit_id" ref="product.product_template_only_form_view"/>
+        <field name="priority">99</field>
         <field name="arch" type="xml">
-            <field name="qty_available" position="after">
+            <xpath expr="//page[@name='general_information']//group[@name='group_general']/div[field[@name='qty_available']]" position="after">
                 <field name="generic_name"/>
-            </field>
-            <field name="categ_id" position="attributes">
-                <attribute name="invisible">1</attribute>
-            </field>
-            <field name="generic_name" position="after">
-                <field name="categ_id" string="Category"/>
+                <xpath expr="//page[@name='general_information']//group[@name='group_standard_price']/field[@name='categ_id']" position="move"/>
                 <field name="fda_category"/>
                 <field name="therapeutic_category"/>
                 <field name="anatomy_category"/>
-            </field>
+            </xpath>
         </field>
     </record>
 

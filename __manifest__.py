@@ -1,6 +1,6 @@
 {
     "name": "Product Information Extension",
-    "version": "19.0.1.0.0",
+    "version": "19.0.1.0.1",
     "category": "Inventory",
     "summary": "Add pharmaceutical and regulatory product information fields",
     "author": "Thein Htoo Aung",
