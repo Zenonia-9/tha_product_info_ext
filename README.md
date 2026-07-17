@@ -14,6 +14,7 @@ Add pharmaceutical and regulatory product information to Odoo 19 product templat
 - Anatomy Category
 - Country of Origin
 - Pack Size
+- Internal Code
 - FDA Code
 
 FDA Category, Therapeutic Category, and Anatomy Category are controlled selection fields. Their stored values use lowercase snake_case keys such as `anti_bactrial`, while the product form displays the original business labels such as **Anti Bactrial**.
@@ -23,7 +24,8 @@ FDA Category, Therapeutic Category, and Anatomy Category are controlled selectio
 - Shows Generic Name after Quantity On Hand.
 - Moves Category below Generic Name and places the FDA and category fields after it.
 - Shows Country of Origin and Pack Size after Purchase Taxes.
-- Shows FDA Code between Reference and Barcode.
+- Replaces the form's Reference widget with Internal Code while preserving the original `default_code` model field and stored data.
+- Shows FDA Code after Internal Code and before Barcode.
 
 ## Dependencies
 
@@ -44,7 +46,7 @@ docker exec odoo_19 odoo -d THA -u tha_product_info_ext --stop-after-init
 docker restart odoo_19
 ```
 
-Verify the module load in `logs/server.log`, then save and reload a product with values in all seven fields.
+Verify the module load in `logs/server.log`, then save and reload a product with values in all eight fields.
 
 ## License
 

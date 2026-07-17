@@ -74,4 +74,5 @@ class ProductTemplate(models.Model):
     )
     pharma_country_of_origin = fields.Char(string="Country of Origin")
     pack_size = fields.Char(string="Pack Size")
+    internal_code = fields.Char(string="Internal Code")
     fda_code = fields.Char(string="FDA Code")
